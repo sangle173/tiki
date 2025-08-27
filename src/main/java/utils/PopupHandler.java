@@ -127,45 +127,54 @@ public class PopupHandler {
         logger.info("Aggressively closing Tiki popup");
 
         try {
-            // Multiple selectors for the specific popup close button that's causing issues
+            // Based on the HTML structure, the close button is an img with alt="close-icon"
+            // Let's try multiple approaches to find and click it
             String[] tikiCloseButtonSelectors = {
+                    "//img[@alt='close-icon']",
+                    "//img[@alt='close-icon' and contains(@class,'hFEtiz')]",
+                    "//img[@alt='close-icon' and @width='32']",
+                    "//picture//img[@alt='close-icon']",
+                    "//div[contains(@style,'flex-direction: column')]//img[@alt='close-icon']",
                     "//div[@data-view-id='popup-manager.close']",
-                    "//div[@class='sc-cbd12f50-3 hgCnrk']",
-                    "//div[@data-view-id='popup-manager.close' and @class='sc-cbd12f50-3 hgCnrk']",
-                    "//div[@class='sc-cbd12f50-2 gLMejz']//img[@alt='close-icon']",
-                    "//img[@alt='close-icon']"
+                    "//div[@class='sc-cbd12f50-3 hgCnrk']"
             };
 
             boolean popupClosed = false;
             
+            // First, let's try to find the specific close icon image
             for (String selector : tikiCloseButtonSelectors) {
                 try {
                     SelenideElement closeButton = $x(selector);
                     if (closeButton.exists() && closeButton.isDisplayed()) {
                         logger.info("Found Tiki popup close button with selector: {}", selector);
                         
-                        // Try regular click first
+                        // Try JavaScript click first since it's more reliable for overlapping elements
                         try {
-                            closeButton.click();
-                            sleep(1000);
-                            
-                            // Check if popup is gone
-                            if (!closeButton.exists() || !closeButton.isDisplayed()) {
-                                logger.info("Popup closed successfully with regular click");
-                                popupClosed = true;
-                                break;
-                            }
-                        } catch (Exception e) {
-                            logger.warn("Regular click failed, trying JavaScript click: {}", e.getMessage());
-                            // Try JavaScript click
+                            logger.info("Trying JavaScript click on close button");
                             executeJavaScript("arguments[0].click();", closeButton);
-                            sleep(1000);
+                            sleep(1500);
                             
-                            // Check if popup is gone
+                            // Check if popup is gone by looking for the close button
                             if (!closeButton.exists() || !closeButton.isDisplayed()) {
                                 logger.info("Popup closed successfully with JavaScript click");
                                 popupClosed = true;
                                 break;
+                            }
+                        } catch (Exception e) {
+                            logger.warn("JavaScript click failed, trying regular click: {}", e.getMessage());
+                            // Try regular click as fallback
+                            try {
+                                closeButton.click();
+                                sleep(1500);
+                                
+                                // Check if popup is gone
+                                if (!closeButton.exists() || !closeButton.isDisplayed()) {
+                                    logger.info("Popup closed successfully with regular click");
+                                    popupClosed = true;
+                                    break;
+                                }
+                            } catch (Exception e2) {
+                                logger.warn("Regular click also failed: {}", e2.getMessage());
                             }
                         }
                     }
@@ -175,33 +184,91 @@ public class PopupHandler {
             }
 
             if (!popupClosed) {
-                // Try alternative approaches
-                logger.info("Standard close buttons didn't work, trying alternative approaches");
-                
+                // Try to click anywhere in the close area using coordinates
+                logger.info("Direct selectors didn't work, trying coordinate-based click");
+                try {
+                    // Find any popup container and try to click in the upper right corner
+                    SelenideElement popupContainer = null;
+                    String[] containerSelectors = {
+                            "//div[@class='sc-cbd12f50-2 gLMejz']",
+                            "//div[@data-view-id='popup-manager']",
+                            "//div[contains(@class,'modal')]",
+                            "//div[contains(@style,'flex-direction: column')]"
+                    };
+                    
+                    for (String containerSelector : containerSelectors) {
+                        SelenideElement container = $x(containerSelector);
+                        if (container.exists() && container.isDisplayed()) {
+                            popupContainer = container;
+                            logger.info("Found popup container with selector: {}", containerSelector);
+                            break;
+                        }
+                    }
+                    
+                    if (popupContainer != null) {
+                        // Try to use JavaScript to find and click the close button within the container
+                        String jsScript = 
+                            "var container = arguments[0];" +
+                            "var closeImg = container.querySelector('img[alt=\"close-icon\"]');" +
+                            "if (closeImg) {" +
+                            "  closeImg.click();" +
+                            "  return true;" +
+                            "}" +
+                            "return false;";
+                        
+                        Boolean result = executeJavaScript(jsScript, popupContainer);
+                        if (Boolean.TRUE.equals(result)) {
+                            logger.info("Successfully clicked close button using JavaScript within container");
+                            sleep(1500);
+                            popupClosed = true;
+                        }
+                    }
+                } catch (Exception e) {
+                    logger.warn("Coordinate-based click failed: {}", e.getMessage());
+                }
+            }
+
+            if (!popupClosed) {
                 // Try pressing ESC key multiple times
+                logger.info("Standard approaches didn't work, trying ESC key");
                 for (int i = 0; i < 3; i++) {
                     actions().sendKeys(org.openqa.selenium.Keys.ESCAPE).perform();
                     sleep(500);
                 }
+                sleep(1000);
                 
-                // Try clicking on overlay/backdrop if exists
-                String[] overlaySelectors = {
-                        "//div[contains(@class,'overlay')]",
-                        "//div[contains(@class,'backdrop')]",
-                        "//div[contains(@class,'modal-overlay')]"
-                };
-                
-                for (String selector : overlaySelectors) {
-                    try {
-                        SelenideElement overlay = $x(selector);
-                        if (overlay.exists()) {
-                            overlay.click();
-                            sleep(1000);
-                            break;
-                        }
-                    } catch (Exception e) {
-                        logger.debug("Overlay selector {} not found: {}", selector, e.getMessage());
+                // Check if ESC worked
+                SelenideElement testPopup = $x("//img[@alt='close-icon']");
+                if (!testPopup.exists() || !testPopup.isDisplayed()) {
+                    logger.info("Popup closed successfully with ESC key");
+                    popupClosed = true;
+                }
+            }
+
+            if (!popupClosed) {
+                // Last resort: try clicking outside the popup
+                logger.info("ESC didn't work, trying to click outside popup");
+                try {
+                    // Click on body element or header area
+                    $("body").click();
+                    sleep(1000);
+                    
+                    // Try clicking on header/navigation area if it exists
+                    SelenideElement header = $x("//header");
+                    if (header.exists()) {
+                        header.click();
+                        sleep(1000);
                     }
+                    
+                    // Final check
+                    SelenideElement testPopup = $x("//img[@alt='close-icon']");
+                    if (!testPopup.exists() || !testPopup.isDisplayed()) {
+                        logger.info("Popup closed by clicking outside");
+                    } else {
+                        logger.warn("Unable to close popup - all methods failed");
+                    }
+                } catch (Exception e) {
+                    logger.warn("Click outside popup failed: {}", e.getMessage());
                 }
             }
 

@@ -1,0 +1,517 @@
+2025-08-27 22:43:46 [main] WARN  org.testng.TestNG - Ignoring duplicate listener : io.qameta.allure.testng.AllureTestNg
+2025-08-27 22:43:46 [main] WARN  org.testng.TestNG - Ignoring duplicate listener : io.qameta.allure.testng.AllureTestNg
+2025-08-27 22:43:46 [main] WARN  org.testng.TestNG - Ignoring duplicate listener : io.qameta.allure.testng.AllureTestNg
+2025-08-27 22:43:46 [TestNG-test=Tiki Functional Tests-1] INFO  tests.BaseTest - Setting up test with browser: chrome and environment: prod
+2025-08-27 22:43:46 [TestNG-test=Tiki Functional Tests-1] INFO  driver.DriverFactory - Initializing chrome browser
+2025-08-27 22:43:47 [TestNG-test=Tiki Functional Tests-1] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-27 22:43:48 [TestNG-test=Tiki Functional Tests-1] INFO  i.g.bonigarcia.wdm.online.Downloader - Downloading https://edgedl.me.gvt1.com/edgedl/chrome/chrome-for-testing/138.0.7204.183/win64/chromedriver-win64.zip
+2025-08-27 22:43:49 [TestNG-test=Tiki Functional Tests-1] INFO  i.g.bonigarcia.wdm.online.Downloader - Extracting driver from compressed file chromedriver-win64.zip
+2025-08-27 22:43:49 [TestNG-test=Tiki Functional Tests-1] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\leduc\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-27 22:43:51 [TestNG-test=Tiki Functional Tests-1] INFO  driver.DriverFactory - Browser initialized successfully
+2025-08-27 22:43:51 [TestNG-test=Tiki Functional Tests-1] INFO  tests.BaseTest - Test setup completed successfully
+2025-08-27 22:43:51 [TestNG-test=Tiki Functional Tests-1] INFO  listeners.TestListener - Starting test: testFilterSearchCondition
+2025-08-27 22:43:51 [TestNG-test=Tiki Functional Tests-1] INFO  driver.DriverFactory - Initializing chrome browser
+2025-08-27 22:43:51 [TestNG-test=Tiki Functional Tests-1] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-27 22:43:51 [TestNG-test=Tiki Functional Tests-1] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\leduc\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-27 22:43:51 [TestNG-test=Tiki Functional Tests-1] INFO  driver.DriverFactory - Browser initialized successfully
+2025-08-27 22:43:51 [TestNG-test=Tiki Functional Tests-1] INFO  pages.BasePage - Navigating to Tiki website: https://tiki.vn
+2025-08-27 22:43:54 [TestNG-test=Tiki Functional Tests-1] INFO  pages.BasePage - Waiting for page to load
+2025-08-27 22:43:55 [TestNG-test=Tiki Functional Tests-1] INFO  pages.BasePage - Waiting for element to be visible: Tiki logo
+2025-08-27 22:43:55 [TestNG-test=Tiki Functional Tests-1] INFO  utils.WaitUtils - Waiting for element with strategy: visible for 10 seconds
+2025-08-27 22:43:55 [TestNG-test=Tiki Functional Tests-1] INFO  utils.WaitUtils - Element wait completed successfully
+2025-08-27 22:43:55 [TestNG-test=Tiki Functional Tests-1] INFO  pages.BasePage - Successfully navigated to Tiki homepage
+2025-08-27 22:43:55 [TestNG-test=Tiki Functional Tests-1] INFO  pages.BasePage - Clicking on 'Nhà Sách Tiki' menu
+2025-08-27 22:43:55 [TestNG-test=Tiki Functional Tests-1] INFO  pages.BasePage - Clicking on element: Nhà Sách Tiki menu
+2025-08-27 22:43:55 [TestNG-test=Tiki Functional Tests-1] INFO  pages.BasePage - Waiting for element to be clickable: Nhà Sách Tiki menu
+2025-08-27 22:43:55 [TestNG-test=Tiki Functional Tests-1] INFO  utils.WaitUtils - Waiting for element with strategy: clickable for 10 seconds
+2025-08-27 22:43:56 [TestNG-test=Tiki Functional Tests-1] INFO  utils.WaitUtils - Element wait completed successfully
+2025-08-27 22:43:56 [TestNG-test=Tiki Functional Tests-1] INFO  pages.BasePage - Successfully clicked on: Nhà Sách Tiki menu
+2025-08-27 22:43:56 [TestNG-test=Tiki Functional Tests-1] INFO  tests.BaseTest - Verifying breadcrumb text
+2025-08-27 22:43:56 [TestNG-test=Tiki Functional Tests-1] INFO  pages.BasePage - Verifying breadcrumb text: Trang ch? > Nhà Sách Tiki
+2025-08-27 22:43:56 [TestNG-test=Tiki Functional Tests-1] INFO  pages.BasePage - Waiting for element to be visible: Breadcrumb
+2025-08-27 22:43:56 [TestNG-test=Tiki Functional Tests-1] INFO  utils.WaitUtils - Waiting for element with strategy: visible for 10 seconds
+2025-08-27 22:43:56 [TestNG-test=Tiki Functional Tests-1] INFO  utils.WaitUtils - Element wait completed successfully
+2025-08-27 22:43:56 [TestNG-test=Tiki Functional Tests-1] INFO  pages.BasePage - Getting text from element: Breadcrumb
+2025-08-27 22:43:56 [TestNG-test=Tiki Functional Tests-1] INFO  pages.BasePage - Waiting for element to be visible: Breadcrumb
+2025-08-27 22:43:56 [TestNG-test=Tiki Functional Tests-1] INFO  utils.WaitUtils - Waiting for element with strategy: visible for 10 seconds
+2025-08-27 22:43:56 [TestNG-test=Tiki Functional Tests-1] INFO  utils.WaitUtils - Element wait completed successfully
+2025-08-27 22:43:56 [TestNG-test=Tiki Functional Tests-1] INFO  pages.BasePage - Retrieved text 'Trang ch?
+Nhà Sách Tiki' from: Breadcrumb
+2025-08-27 22:43:56 [TestNG-test=Tiki Functional Tests-1] INFO  pages.BasePage - Breadcrumb verification result: true (Expected: Trang ch? > Nhà Sách Tiki, Actual: Trang ch?
+Nhà Sách Tiki)
+2025-08-27 22:43:56 [TestNG-test=Tiki Functional Tests-1] INFO  tests.BaseTest - Breadcrumb verification passed
+2025-08-27 22:43:56 [TestNG-test=Tiki Functional Tests-1] INFO  pages.BasePage - Clicking on 'T?t c?' button
+2025-08-27 22:43:56 [TestNG-test=Tiki Functional Tests-1] INFO  pages.BasePage - Scrolling to element: 'T?t c?' button
+2025-08-27 22:44:06 [TestNG-test=Tiki Functional Tests-1] INFO  c.codeborne.selenide.impl.FileHelper - Creating folder: D:\tiki\tiki\target\screenshots
+2025-08-27 22:44:07 [TestNG-test=Tiki Functional Tests-1] ERROR listeners.TestListener - Test failed: testFilterSearchCondition
+2025-08-27 22:44:07 [TestNG-test=Tiki Functional Tests-1] ERROR listeners.TestListener - Failure reason: Element not found {By.xpath: //span[contains(text(),'T?t c?')]}
+Expected: exist
+Screenshot: file:/D:/tiki/tiki/target/screenshots/1756309446804.0.png
+Page source: file:/D:/tiki/tiki/target/screenshots/1756309446804.0.html
+Timeout: 10 s.
+Caused by: NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[contains(text(),'T?t c?')]"}
+2025-08-27 22:44:07 [TestNG-test=Tiki Functional Tests-1] INFO  listeners.TestListener - Video recording attachment placeholder
+2025-08-27 22:44:07 [TestNG-test=Tiki Functional Tests-1] INFO  driver.DriverFactory - Closing browser
+2025-08-27 22:44:07 [TestNG-test=Tiki Functional Tests-1] INFO  c.c.s.d.CloseDriverCommand - Close webdriver: 19 -> ChromeDriver: chrome on windows (42eccc89d2e670d03a73397c63697c23)...
+2025-08-27 22:44:07 [TestNG-test=Tiki Functional Tests-1] INFO  c.c.s.d.CloseDriverCommand - Closed webdriver 19 in 212 ms
+2025-08-27 22:44:07 [TestNG-test=Tiki Functional Tests-1] INFO  c.c.s.d.DisposablesRegistry - Unregister WebDriverInstance[config=StaticConfig, webDriver=ChromeDriver: chrome on windows (null), proxy=null, downloadsFolder=D:\tiki\tiki\build\downloads] in 19 [size=0]
+2025-08-27 22:44:07 [TestNG-test=Tiki Functional Tests-1] INFO  tests.BaseTest - Tearing down test
+2025-08-27 22:44:07 [TestNG-test=Tiki Functional Tests-1] INFO  tests.BaseTest - Test teardown completed
+2025-08-27 22:52:54 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\leduc\AppData\Local\JetBrains\IdeaIC2025.1\temp-testng-customsuite.xml
+
+2025-08-27 22:54:43 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  Command line suite
+
+2025-08-27 22:56:24 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  Command line suite
+
+2025-08-27 22:56:24 [main] INFO  tests.BaseTest - Setting up test with browser: chrome and environment: prod
+2025-08-27 22:56:24 [main] INFO  driver.DriverFactory - Initializing chrome browser
+2025-08-27 22:56:24 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-27 22:56:24 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\leduc\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-27 22:56:25 [main] INFO  driver.DriverFactory - Browser initialized successfully
+2025-08-27 22:56:25 [main] INFO  tests.BaseTest - Test setup completed successfully
+2025-08-27 22:56:25 [main] INFO  pages.BasePage - Navigating to Tiki website: https://tiki.vn
+2025-08-27 22:56:27 [main] INFO  pages.BasePage - Waiting for page to load
+2025-08-27 22:56:28 [main] INFO  pages.BasePage - Waiting for element to be visible: Tiki logo
+2025-08-27 22:56:28 [main] INFO  utils.WaitUtils - Waiting for element with strategy: visible for 10 seconds
+2025-08-27 22:56:28 [main] INFO  utils.WaitUtils - Element wait completed successfully
+2025-08-27 22:56:28 [main] INFO  pages.BasePage - Successfully navigated to Tiki homepage
+2025-08-27 22:56:28 [main] INFO  pages.BasePage - Clicking on 'NhÃ  SÃ¡ch Tiki' menu
+2025-08-27 22:56:28 [main] INFO  pages.BasePage - Clicking on element: NhÃ  SÃ¡ch Tiki menu
+2025-08-27 22:56:28 [main] INFO  pages.BasePage - Waiting for element to be clickable: NhÃ  SÃ¡ch Tiki menu
+2025-08-27 22:56:28 [main] INFO  utils.WaitUtils - Waiting for element with strategy: clickable for 10 seconds
+2025-08-27 22:56:28 [main] ERROR utils.WaitUtils - Wait for element failed: invalid selector: An invalid or illegal selector was specified
+  (Session info: chrome=138.0.7204.184)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.13'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [4285e005eab6de45aac021331b533934, findElement {using=css selector, value=//a[@href='/nha-sach-tiki/c8322']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\leduc\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51002}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51002/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4285e005eab6de45aac021331b533934
+2025-08-27 22:56:28 [main] INFO  tests.BaseTest - Tearing down test
+2025-08-27 22:56:28 [main] INFO  driver.DriverFactory - Closing browser
+2025-08-27 22:56:28 [main] INFO  c.c.s.d.CloseDriverCommand - Close webdriver: 1 -> ChromeDriver: chrome on windows (4285e005eab6de45aac021331b533934)...
+2025-08-27 22:56:28 [main] INFO  c.c.s.d.CloseDriverCommand - Closed webdriver 1 in 151 ms
+2025-08-27 22:56:28 [main] INFO  c.c.s.d.DisposablesRegistry - Unregister WebDriverInstance[config=StaticConfig, webDriver=ChromeDriver: chrome on windows (null), proxy=null, downloadsFolder=D:\tiki\tiki\build\downloads] in 1 [size=0]
+2025-08-27 22:56:28 [main] INFO  tests.BaseTest - Test teardown completed
+2025-08-27 22:57:23 [main] INFO  tests.BaseTest - Setting up test with browser: chrome and environment: prod
+2025-08-27 22:57:23 [main] INFO  driver.DriverFactory - Initializing chrome browser
+2025-08-27 22:57:24 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-27 22:57:24 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\leduc\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-27 22:57:26 [main] INFO  driver.DriverFactory - Browser initialized successfully
+2025-08-27 22:57:26 [main] INFO  tests.BaseTest - Test setup completed successfully
+2025-08-27 22:57:26 [main] INFO  pages.BasePage - Navigating to Tiki website: https://tiki.vn
+2025-08-27 22:57:29 [main] INFO  pages.BasePage - Waiting for page to load
+2025-08-27 22:57:30 [main] INFO  utils.PopupHandler - Popup detected, attempting to close
+2025-08-27 22:57:30 [main] INFO  utils.PopupHandler - Checking for visible popups
+2025-08-27 22:57:30 [main] INFO  utils.PopupHandler - Found visible popup with selector: //div[@class='sc-cbd12f50-2 gLMejz']
+2025-08-27 22:57:30 [main] INFO  utils.PopupHandler - Attempting to close popup: //div[@class='sc-cbd12f50-2 gLMejz']
+2025-08-27 22:57:30 [main] INFO  utils.PopupHandler - Clicking close button with selector: //img[@alt='close-icon']
+2025-08-27 22:57:31 [main] INFO  utils.PopupHandler - Popup successfully closed
+2025-08-27 22:57:31 [main] INFO  pages.BasePage - Waiting for element to be visible: Tiki logo
+2025-08-27 22:57:31 [main] INFO  utils.WaitUtils - Waiting for element with strategy: visible for 10 seconds
+2025-08-27 22:57:31 [main] INFO  utils.WaitUtils - Element wait completed successfully
+2025-08-27 22:57:31 [main] INFO  pages.BasePage - Successfully navigated to Tiki homepage
+2025-08-27 22:57:31 [main] INFO  pages.BasePage - Clicking on 'Nhà Sách Tiki' menu
+2025-08-27 22:57:31 [main] INFO  pages.BasePage - Clicking on element: Nhà Sách Tiki menu
+2025-08-27 22:57:31 [main] INFO  pages.BasePage - Waiting for element to be clickable: Nhà Sách Tiki menu
+2025-08-27 22:57:31 [main] INFO  utils.WaitUtils - Waiting for element with strategy: clickable for 10 seconds
+2025-08-27 22:57:31 [main] ERROR utils.WaitUtils - Wait for element failed: invalid selector: An invalid or illegal selector was specified
+  (Session info: chrome=138.0.7204.184)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.13'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [bbc4d801b807a9ef12e1145463cceca4, findElement {using=css selector, value=//a[@href='/nha-sach-tiki/c8322']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\leduc\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51071}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51071/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: bbc4d801b807a9ef12e1145463cceca4
+2025-08-27 22:57:31 [main] INFO  tests.BaseTest - Tearing down test
+2025-08-27 22:57:31 [main] INFO  driver.DriverFactory - Closing browser
+2025-08-27 22:57:31 [main] INFO  c.c.s.d.CloseDriverCommand - Close webdriver: 1 -> ChromeDriver: chrome on windows (bbc4d801b807a9ef12e1145463cceca4)...
+2025-08-27 22:57:31 [main] INFO  c.c.s.d.CloseDriverCommand - Closed webdriver 1 in 121 ms
+2025-08-27 22:57:31 [main] INFO  c.c.s.d.DisposablesRegistry - Unregister WebDriverInstance[config=StaticConfig, webDriver=ChromeDriver: chrome on windows (null), proxy=null, downloadsFolder=D:\tiki\tiki\build\downloads] in 1 [size=0]
+2025-08-27 22:57:31 [main] INFO  tests.BaseTest - Test teardown completed
+2025-08-27 22:58:13 [main] INFO  tests.BaseTest - Setting up test with browser: chrome and environment: prod
+2025-08-27 22:58:13 [main] INFO  driver.DriverFactory - Initializing chrome browser
+2025-08-27 22:58:14 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-27 22:58:14 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\leduc\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-27 22:58:15 [main] INFO  driver.DriverFactory - Browser initialized successfully
+2025-08-27 22:58:15 [main] INFO  tests.BaseTest - Test setup completed successfully
+2025-08-27 22:58:15 [main] INFO  pages.BasePage - Navigating to Tiki website: https://tiki.vn
+2025-08-27 22:58:16 [main] INFO  pages.BasePage - Waiting for page to load
+2025-08-27 22:58:17 [main] INFO  pages.BasePage - Waiting for element to be visible: Tiki logo
+2025-08-27 22:58:17 [main] INFO  utils.WaitUtils - Waiting for element with strategy: visible for 10 seconds
+2025-08-27 22:58:27 [main] INFO  c.codeborne.selenide.impl.FileHelper - Creating folder: D:\tiki\tiki\target\screenshots
+2025-08-27 22:58:27 [main] INFO  tests.BaseTest - Tearing down test
+2025-08-27 22:58:27 [main] INFO  driver.DriverFactory - Closing browser
+2025-08-27 22:58:27 [main] INFO  c.c.s.d.CloseDriverCommand - Close webdriver: 1 -> ChromeDriver: chrome on windows (1b6dc1262d1551fc68e26372dfe04c98)...
+2025-08-27 22:58:28 [main] INFO  c.c.s.d.CloseDriverCommand - Closed webdriver 1 in 175 ms
+2025-08-27 22:58:28 [main] INFO  c.c.s.d.DisposablesRegistry - Unregister WebDriverInstance[config=StaticConfig, webDriver=ChromeDriver: chrome on windows (null), proxy=null, downloadsFolder=D:\tiki\tiki\build\downloads] in 1 [size=0]
+2025-08-27 22:58:28 [main] INFO  tests.BaseTest - Test teardown completed
+2025-08-27 22:58:43 [main] INFO  tests.BaseTest - Setting up test with browser: chrome and environment: prod
+2025-08-27 22:58:43 [main] INFO  driver.DriverFactory - Initializing chrome browser
+2025-08-27 22:58:44 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-27 22:58:44 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\leduc\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-27 22:58:45 [main] INFO  driver.DriverFactory - Browser initialized successfully
+2025-08-27 22:58:45 [main] INFO  tests.BaseTest - Test setup completed successfully
+2025-08-27 22:58:45 [main] INFO  pages.BasePage - Navigating to Tiki website: https://tiki.vn
+2025-08-27 22:58:46 [main] INFO  pages.BasePage - Waiting for page to load
+2025-08-27 22:58:47 [main] INFO  pages.BasePage - Waiting for element to be visible: Tiki logo
+2025-08-27 22:58:47 [main] INFO  utils.WaitUtils - Waiting for element with strategy: visible for 10 seconds
+2025-08-27 22:58:47 [main] INFO  utils.WaitUtils - Element wait completed successfully
+2025-08-27 22:58:47 [main] INFO  pages.BasePage - Successfully navigated to Tiki homepage
+2025-08-27 22:58:47 [main] INFO  pages.BasePage - Clicking on 'Nhà Sách Tiki' menu
+2025-08-27 22:58:47 [main] INFO  pages.BasePage - Clicking on element: Nhà Sách Tiki menu
+2025-08-27 22:58:47 [main] INFO  pages.BasePage - Waiting for element to be clickable: Nhà Sách Tiki menu
+2025-08-27 22:58:47 [main] INFO  utils.WaitUtils - Waiting for element with strategy: clickable for 10 seconds
+2025-08-27 22:58:47 [main] INFO  utils.WaitUtils - Element wait completed successfully
+2025-08-27 22:58:47 [main] INFO  pages.BasePage - Successfully clicked on: Nhà Sách Tiki menu
+2025-08-27 22:58:47 [main] INFO  tests.BaseTest - Tearing down test
+2025-08-27 22:58:47 [main] INFO  driver.DriverFactory - Closing browser
+2025-08-27 22:58:47 [main] INFO  c.c.s.d.CloseDriverCommand - Close webdriver: 1 -> ChromeDriver: chrome on windows (e4cc4ef29aaf859bb0560c5068a239b3)...
+2025-08-27 22:58:47 [main] INFO  c.c.s.d.CloseDriverCommand - Closed webdriver 1 in 195 ms
+2025-08-27 22:58:47 [main] INFO  c.c.s.d.DisposablesRegistry - Unregister WebDriverInstance[config=StaticConfig, webDriver=ChromeDriver: chrome on windows (null), proxy=null, downloadsFolder=D:\tiki\tiki\build\downloads] in 1 [size=0]
+2025-08-27 22:58:47 [main] INFO  tests.BaseTest - Test teardown completed
+2025-08-27 22:59:26 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  Command line suite
+
+2025-08-27 22:59:26 [main] INFO  tests.BaseTest - Setting up test with browser: chrome and environment: prod
+2025-08-27 22:59:26 [main] INFO  driver.DriverFactory - Initializing chrome browser
+2025-08-27 22:59:26 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-27 22:59:26 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\leduc\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-27 22:59:27 [main] INFO  driver.DriverFactory - Browser initialized successfully
+2025-08-27 22:59:27 [main] INFO  tests.BaseTest - Test setup completed successfully
+2025-08-27 22:59:27 [main] INFO  pages.BasePage - Navigating to Tiki website: https://tiki.vn
+2025-08-27 22:59:29 [main] INFO  pages.BasePage - Waiting for page to load
+2025-08-27 22:59:30 [main] INFO  pages.BasePage - Waiting for element to be visible: Tiki logo
+2025-08-27 22:59:30 [main] INFO  utils.WaitUtils - Waiting for element with strategy: visible for 10 seconds
+2025-08-27 22:59:31 [main] INFO  utils.WaitUtils - Element wait completed successfully
+2025-08-27 22:59:31 [main] INFO  pages.BasePage - Successfully navigated to Tiki homepage
+2025-08-27 22:59:31 [main] INFO  pages.BasePage - Clicking on 'NhÃ  SÃ¡ch Tiki' menu
+2025-08-27 22:59:31 [main] INFO  pages.BasePage - Clicking on element: NhÃ  SÃ¡ch Tiki menu
+2025-08-27 22:59:31 [main] INFO  pages.BasePage - Waiting for element to be clickable: NhÃ  SÃ¡ch Tiki menu
+2025-08-27 22:59:31 [main] INFO  utils.WaitUtils - Waiting for element with strategy: clickable for 10 seconds
+2025-08-27 22:59:31 [main] INFO  utils.WaitUtils - Element wait completed successfully
+2025-08-27 22:59:31 [main] INFO  pages.BasePage - Successfully clicked on: NhÃ  SÃ¡ch Tiki menu
+2025-08-27 22:59:53 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  Command line suite
+
+2025-08-27 22:59:53 [main] INFO  tests.BaseTest - Setting up test with browser: chrome and environment: prod
+2025-08-27 22:59:53 [main] INFO  driver.DriverFactory - Initializing chrome browser
+2025-08-27 22:59:54 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-27 22:59:54 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\leduc\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-27 22:59:54 [main] INFO  driver.DriverFactory - Browser initialized successfully
+2025-08-27 22:59:54 [main] INFO  tests.BaseTest - Test setup completed successfully
+2025-08-27 22:59:55 [main] INFO  pages.BasePage - Navigating to Tiki website: https://tiki.vn
+2025-08-27 22:59:57 [main] INFO  pages.BasePage - Waiting for page to load
+2025-08-27 22:59:58 [main] INFO  pages.BasePage - Waiting for element to be visible: Tiki logo
+2025-08-27 22:59:58 [main] INFO  utils.WaitUtils - Waiting for element with strategy: visible for 10 seconds
+2025-08-27 22:59:58 [main] INFO  utils.WaitUtils - Element wait completed successfully
+2025-08-27 22:59:58 [main] INFO  pages.BasePage - Successfully navigated to Tiki homepage
+2025-08-27 22:59:58 [main] INFO  pages.BasePage - Clicking on 'NhÃ  SÃ¡ch Tiki' menu
+2025-08-27 22:59:58 [main] INFO  pages.BasePage - Clicking on element: NhÃ  SÃ¡ch Tiki menu
+2025-08-27 22:59:58 [main] INFO  pages.BasePage - Waiting for element to be clickable: NhÃ  SÃ¡ch Tiki menu
+2025-08-27 22:59:58 [main] INFO  utils.WaitUtils - Waiting for element with strategy: clickable for 10 seconds
+2025-08-27 22:59:58 [main] INFO  utils.WaitUtils - Element wait completed successfully
+2025-08-27 23:00:08 [main] WARN  c.c.s.impl.WebPageSourceExtractor - Failed to save page source to 1756310408936.0
+org.openqa.selenium.remote.UnreachableBrowserException: Error communicating with the remote browser. It may have died.
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.13'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [738e95a3ab2a410d0559d604170e0b02, getPageSource []]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\leduc\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51585}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51585/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 738e95a3ab2a410d0559d604170e0b02
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:634)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:680)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:684)
+	at org.openqa.selenium.remote.RemoteWebDriver.getPageSource(RemoteWebDriver.java:390)
+	at com.codeborne.selenide.impl.WebPageSourceExtractor.extract(WebPageSourceExtractor.java:37)
+	at com.codeborne.selenide.impl.WebPageSourceExtractor.extract(WebPageSourceExtractor.java:31)
+	at com.codeborne.selenide.impl.ScreenShotLaboratory.savePageSourceToFile(ScreenShotLaboratory.java:312)
+	at com.codeborne.selenide.impl.ScreenShotLaboratory.takeScreenShot(ScreenShotLaboratory.java:133)
+	at com.codeborne.selenide.impl.ScreenShotLaboratory.lambda$takeScreenshot$15(ScreenShotLaboratory.java:440)
+	at com.codeborne.selenide.impl.ScreenShotLaboratory.ifReportsFolderNotNull(ScreenShotLaboratory.java:530)
+	at com.codeborne.selenide.impl.ScreenShotLaboratory.lambda$takeScreenshot$16(ScreenShotLaboratory.java:439)
+	at com.codeborne.selenide.impl.ScreenShotLaboratory.ifWebDriverStarted(ScreenShotLaboratory.java:520)
+	at com.codeborne.selenide.impl.ScreenShotLaboratory.takeScreenshot(ScreenShotLaboratory.java:438)
+	at com.codeborne.selenide.ex.UIAssertionError.wrapThrowable(UIAssertionError.java:123)
+	at com.codeborne.selenide.ex.UIAssertionError.wrap(UIAssertionError.java:103)
+	at com.codeborne.selenide.impl.SelenideElementProxy.invoke(SelenideElementProxy.java:89)
+	at jdk.proxy2/jdk.proxy2.$Proxy16.click(Unknown Source)
+	at pages.BasePage.clickElement(BasePage.java:34)
+	at pages.HomePage.clickNhaSachTikiMenu(HomePage.java:35)
+	at tests.FilterSearchTest.testFilterSearchCondition(FilterSearchTest.java:31)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:848)
+	at org.testng.TestRunner.run(TestRunner.java:621)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at com.microsoft.java.test.runner.testng.TestNGRunner.run(TestNGRunner.java:45)
+	at com.microsoft.java.test.runner.testng.TestNGLauncher.execute(TestNGLauncher.java:32)
+	at com.microsoft.java.test.runner.Launcher.main(Launcher.java:57)
+Caused by: java.io.UncheckedIOException: java.net.ConnectException
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute0(JdkHttpClient.java:450)
+	at org.openqa.selenium.remote.http.AddSeleniumUserAgent.lambda$apply$0(AddSeleniumUserAgent.java:42)
+	at org.openqa.selenium.remote.http.Filter.lambda$andFinally$1(Filter.java:55)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute(JdkHttpClient.java:366)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:188)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:200)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:607)
+	... 47 common frames omitted
+Caused by: java.net.ConnectException: null
+	at java.net.http/jdk.internal.net.http.common.Utils.toConnectException(Utils.java:1083)
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:198)
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.checkRetryConnect(PlainHttpConnection.java:230)
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$1(PlainHttpConnection.java:206)
+	at java.base/java.util.concurrent.CompletableFuture.uniHandle(CompletableFuture.java:934)
+	at java.base/java.util.concurrent.CompletableFuture$UniHandle.tryFire(CompletableFuture.java:911)
+	at java.base/java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1773)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.nio.channels.ClosedChannelException: null
+	at java.base/sun.nio.ch.SocketChannelImpl.ensureOpen(SocketChannelImpl.java:195)
+	at java.base/sun.nio.ch.SocketChannelImpl.beginConnect(SocketChannelImpl.java:760)
+	at java.base/sun.nio.ch.SocketChannelImpl.connect(SocketChannelImpl.java:848)
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$0(PlainHttpConnection.java:183)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:569)
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:185)
+	... 9 common frames omitted
+2025-08-27 23:00:08 [main] INFO  c.codeborne.selenide.impl.FileHelper - Creating folder: D:\tiki\tiki\target\screenshots
+2025-08-27 23:00:08 [main] ERROR c.c.s.impl.ScreenShotLaboratory - Failed to take screenshot to 1756310408936.0
+org.openqa.selenium.remote.UnreachableBrowserException: Error communicating with the remote browser. It may have died.
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.13'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [738e95a3ab2a410d0559d604170e0b02, screenshot []]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\leduc\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51585}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51585/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 738e95a3ab2a410d0559d604170e0b02
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:634)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:680)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:684)
+	at org.openqa.selenium.remote.RemoteWebDriver.getScreenshotAs(RemoteWebDriver.java:330)
+	at com.codeborne.selenide.impl.WebdriverPhotographer.takeScreenshot(WebdriverPhotographer.java:19)
+	at com.codeborne.selenide.impl.ScreenShotLaboratory.savePageImageToFile(ScreenShotLaboratory.java:285)
+	at com.codeborne.selenide.impl.ScreenShotLaboratory.takeScreenShot(ScreenShotLaboratory.java:134)
+	at com.codeborne.selenide.impl.ScreenShotLaboratory.lambda$takeScreenshot$15(ScreenShotLaboratory.java:440)
+	at com.codeborne.selenide.impl.ScreenShotLaboratory.ifReportsFolderNotNull(ScreenShotLaboratory.java:530)
+	at com.codeborne.selenide.impl.ScreenShotLaboratory.lambda$takeScreenshot$16(ScreenShotLaboratory.java:439)
+	at com.codeborne.selenide.impl.ScreenShotLaboratory.ifWebDriverStarted(ScreenShotLaboratory.java:520)
+	at com.codeborne.selenide.impl.ScreenShotLaboratory.takeScreenshot(ScreenShotLaboratory.java:438)
+	at com.codeborne.selenide.ex.UIAssertionError.wrapThrowable(UIAssertionError.java:123)
+	at com.codeborne.selenide.ex.UIAssertionError.wrap(UIAssertionError.java:103)
+	at com.codeborne.selenide.impl.SelenideElementProxy.invoke(SelenideElementProxy.java:89)
+	at jdk.proxy2/jdk.proxy2.$Proxy16.click(Unknown Source)
+	at pages.BasePage.clickElement(BasePage.java:34)
+	at pages.HomePage.clickNhaSachTikiMenu(HomePage.java:35)
+	at tests.FilterSearchTest.testFilterSearchCondition(FilterSearchTest.java:31)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:848)
+	at org.testng.TestRunner.run(TestRunner.java:621)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+	at org.testng.TestNG.runSuites(TestNG.java:1114)
+	at org.testng.TestNG.run(TestNG.java:1082)
+	at com.microsoft.java.test.runner.testng.TestNGRunner.run(TestNGRunner.java:45)
+	at com.microsoft.java.test.runner.testng.TestNGLauncher.execute(TestNGLauncher.java:32)
+	at com.microsoft.java.test.runner.Launcher.main(Launcher.java:57)
+Caused by: java.io.UncheckedIOException: java.net.ConnectException
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute0(JdkHttpClient.java:450)
+	at org.openqa.selenium.remote.http.AddSeleniumUserAgent.lambda$apply$0(AddSeleniumUserAgent.java:42)
+	at org.openqa.selenium.remote.http.Filter.lambda$andFinally$1(Filter.java:55)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute(JdkHttpClient.java:366)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:188)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:200)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:607)
+	... 46 common frames omitted
+Caused by: java.net.ConnectException: null
+	at java.net.http/jdk.internal.net.http.common.Utils.toConnectException(Utils.java:1083)
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:198)
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.checkRetryConnect(PlainHttpConnection.java:230)
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$1(PlainHttpConnection.java:206)
+	at java.base/java.util.concurrent.CompletableFuture.uniHandle(CompletableFuture.java:934)
+	at java.base/java.util.concurrent.CompletableFuture$UniHandle.tryFire(CompletableFuture.java:911)
+	at java.base/java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1773)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.nio.channels.ClosedChannelException: null
+	at java.base/sun.nio.ch.SocketChannelImpl.ensureOpen(SocketChannelImpl.java:195)
+	at java.base/sun.nio.ch.SocketChannelImpl.beginConnect(SocketChannelImpl.java:760)
+	at java.base/sun.nio.ch.SocketChannelImpl.connect(SocketChannelImpl.java:848)
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$0(PlainHttpConnection.java:183)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:569)
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:185)
+	... 9 common frames omitted
+2025-08-27 23:00:08 [main] INFO  tests.BaseTest - Tearing down test
+2025-08-27 23:00:08 [main] INFO  driver.DriverFactory - Closing browser
+2025-08-27 23:00:08 [main] INFO  c.c.s.d.CloseDriverCommand - Close webdriver: 1 -> ChromeDriver: chrome on windows (738e95a3ab2a410d0559d604170e0b02)...
+2025-08-27 23:00:09 [main] INFO  c.c.s.d.CloseDriverCommand - Closed webdriver 1 in 9 ms
+2025-08-27 23:00:09 [main] INFO  c.c.s.d.DisposablesRegistry - Unregister WebDriverInstance[config=StaticConfig, webDriver=ChromeDriver: chrome on windows (null), proxy=null, downloadsFolder=D:\tiki\tiki\build\downloads] in 1 [size=0]
+2025-08-27 23:00:09 [main] INFO  tests.BaseTest - Test teardown completed
+2025-08-27 23:00:27 [main] INFO  tests.BaseTest - Setting up test with browser: chrome and environment: prod
+2025-08-27 23:00:27 [main] INFO  driver.DriverFactory - Initializing chrome browser
+2025-08-27 23:00:28 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-27 23:00:28 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\leduc\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-27 23:00:29 [main] INFO  driver.DriverFactory - Browser initialized successfully
+2025-08-27 23:00:29 [main] INFO  tests.BaseTest - Test setup completed successfully
+2025-08-27 23:00:29 [main] INFO  pages.BasePage - Navigating to Tiki website: https://tiki.vn
+2025-08-27 23:00:31 [main] INFO  pages.BasePage - Waiting for page to load
+2025-08-27 23:00:32 [main] INFO  pages.BasePage - Waiting for element to be visible: Tiki logo
+2025-08-27 23:00:32 [main] INFO  utils.WaitUtils - Waiting for element with strategy: visible for 10 seconds
+2025-08-27 23:00:32 [main] INFO  utils.WaitUtils - Element wait completed successfully
+2025-08-27 23:00:32 [main] INFO  pages.BasePage - Successfully navigated to Tiki homepage
+2025-08-27 23:00:32 [main] INFO  pages.BasePage - Clicking on 'Nhà Sách Tiki' menu
+2025-08-27 23:00:32 [main] INFO  pages.BasePage - Clicking on element: Nhà Sách Tiki menu
+2025-08-27 23:00:32 [main] INFO  pages.BasePage - Waiting for element to be clickable: Nhà Sách Tiki menu
+2025-08-27 23:00:32 [main] INFO  utils.WaitUtils - Waiting for element with strategy: clickable for 10 seconds
+2025-08-27 23:00:32 [main] INFO  utils.WaitUtils - Element wait completed successfully
+2025-08-27 23:00:32 [main] INFO  pages.BasePage - Successfully clicked on: Nhà Sách Tiki menu
+2025-08-27 23:01:11 [main] INFO  tests.BaseTest - Tearing down test
+2025-08-27 23:01:11 [main] INFO  driver.DriverFactory - Closing browser
+2025-08-27 23:01:11 [main] INFO  c.c.s.d.CloseDriverCommand - Close webdriver: 1 -> ChromeDriver: chrome on windows (bb4ba77e2f5a789ba221871208e39621)...
+2025-08-27 23:01:11 [main] INFO  c.c.s.d.CloseDriverCommand - Closed webdriver 1 in 172 ms
+2025-08-27 23:01:11 [main] INFO  c.c.s.d.DisposablesRegistry - Unregister WebDriverInstance[config=StaticConfig, webDriver=ChromeDriver: chrome on windows (null), proxy=null, downloadsFolder=D:\tiki\tiki\build\downloads] in 1 [size=0]
+2025-08-27 23:01:11 [main] INFO  tests.BaseTest - Test teardown completed
+2025-08-27 23:01:57 [main] INFO  tests.BaseTest - Setting up test with browser: chrome and environment: prod
+2025-08-27 23:01:57 [main] INFO  driver.DriverFactory - Initializing chrome browser
+2025-08-27 23:01:57 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-27 23:01:58 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\leduc\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-27 23:01:59 [main] INFO  driver.DriverFactory - Browser initialized successfully
+2025-08-27 23:01:59 [main] INFO  tests.BaseTest - Test setup completed successfully
+2025-08-27 23:01:59 [main] INFO  pages.BasePage - Navigating to Tiki website: https://tiki.vn
+2025-08-27 23:02:01 [main] INFO  pages.BasePage - Waiting for page to load
+2025-08-27 23:02:02 [main] INFO  pages.BasePage - Waiting for element to be visible: Tiki logo
+2025-08-27 23:02:02 [main] INFO  utils.WaitUtils - Waiting for element with strategy: visible for 10 seconds
+2025-08-27 23:02:02 [main] INFO  utils.WaitUtils - Element wait completed successfully
+2025-08-27 23:02:02 [main] INFO  pages.BasePage - Successfully navigated to Tiki homepage
+2025-08-27 23:02:02 [main] INFO  pages.BasePage - Clicking on 'Nhà Sách Tiki' menu
+2025-08-27 23:02:02 [main] INFO  pages.BasePage - Clicking on element: Nhà Sách Tiki menu
+2025-08-27 23:02:02 [main] INFO  pages.BasePage - Waiting for element to be clickable: Nhà Sách Tiki menu
+2025-08-27 23:02:02 [main] INFO  utils.WaitUtils - Waiting for element with strategy: clickable for 10 seconds
+2025-08-27 23:02:02 [main] INFO  utils.WaitUtils - Element wait completed successfully
+2025-08-27 23:02:02 [main] INFO  pages.BasePage - Successfully clicked on: Nhà Sách Tiki menu
+2025-08-27 23:02:02 [main] INFO  tests.BaseTest - Verifying breadcrumb text
+2025-08-27 23:02:02 [main] INFO  pages.BasePage - Verifying breadcrumb text: Trang ch? > Nhà Sách Tiki
+2025-08-27 23:02:02 [main] INFO  pages.BasePage - Waiting for element to be visible: Breadcrumb
+2025-08-27 23:02:02 [main] INFO  utils.WaitUtils - Waiting for element with strategy: visible for 10 seconds
+2025-08-27 23:02:03 [main] INFO  utils.WaitUtils - Element wait completed successfully
+2025-08-27 23:02:03 [main] INFO  pages.BasePage - Getting text from element: Breadcrumb
+2025-08-27 23:02:03 [main] INFO  pages.BasePage - Waiting for element to be visible: Breadcrumb
+2025-08-27 23:02:03 [main] INFO  utils.WaitUtils - Waiting for element with strategy: visible for 10 seconds
+2025-08-27 23:02:03 [main] INFO  utils.WaitUtils - Element wait completed successfully
+2025-08-27 23:02:03 [main] INFO  pages.BasePage - Retrieved text 'Trang ch?
+Nhà Sách Tiki' from: Breadcrumb
+2025-08-27 23:02:03 [main] INFO  pages.BasePage - Breadcrumb verification result: true (Expected: Trang ch? > Nhà Sách Tiki, Actual: Trang ch?
+Nhà Sách Tiki)
+2025-08-27 23:02:03 [main] INFO  tests.BaseTest - Breadcrumb verification passed
+2025-08-27 23:02:03 [main] INFO  tests.BaseTest - Tearing down test
+2025-08-27 23:02:03 [main] INFO  driver.DriverFactory - Closing browser
+2025-08-27 23:02:03 [main] INFO  c.c.s.d.CloseDriverCommand - Close webdriver: 1 -> ChromeDriver: chrome on windows (e6562d30aed96f2339aafdc252755be5)...
+2025-08-27 23:02:03 [main] INFO  c.c.s.d.CloseDriverCommand - Closed webdriver 1 in 148 ms
+2025-08-27 23:02:03 [main] INFO  c.c.s.d.DisposablesRegistry - Unregister WebDriverInstance[config=StaticConfig, webDriver=ChromeDriver: chrome on windows (null), proxy=null, downloadsFolder=D:\tiki\tiki\build\downloads] in 1 [size=0]
+2025-08-27 23:02:03 [main] INFO  tests.BaseTest - Test teardown completed
+2025-08-27 23:05:10 [main] INFO  tests.BaseTest - Setting up test with browser: chrome and environment: prod
+2025-08-27 23:05:10 [main] INFO  driver.DriverFactory - Initializing chrome browser
+2025-08-27 23:05:10 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-27 23:05:10 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\leduc\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-27 23:05:11 [main] INFO  driver.DriverFactory - Browser initialized successfully
+2025-08-27 23:05:11 [main] INFO  tests.BaseTest - Test setup completed successfully
+2025-08-27 23:05:11 [main] INFO  pages.BasePage - Navigating to Tiki website: https://tiki.vn
+2025-08-27 23:05:15 [main] INFO  pages.BasePage - Waiting for page to load
+2025-08-27 23:05:16 [main] INFO  pages.BasePage - Waiting for element to be visible: Tiki logo
+2025-08-27 23:05:16 [main] INFO  utils.WaitUtils - Waiting for element with strategy: visible for 10 seconds
+2025-08-27 23:05:16 [main] INFO  utils.WaitUtils - Element wait completed successfully
+2025-08-27 23:05:16 [main] INFO  pages.BasePage - Successfully navigated to Tiki homepage
+2025-08-27 23:05:16 [main] INFO  pages.BasePage - Clicking on 'Nhà Sách Tiki' menu
+2025-08-27 23:05:16 [main] INFO  pages.BasePage - Clicking on element: Nhà Sách Tiki menu
+2025-08-27 23:05:16 [main] INFO  pages.BasePage - Waiting for element to be clickable: Nhà Sách Tiki menu
+2025-08-27 23:05:16 [main] INFO  utils.WaitUtils - Waiting for element with strategy: clickable for 10 seconds
+2025-08-27 23:05:16 [main] INFO  utils.WaitUtils - Element wait completed successfully
+2025-08-27 23:05:26 [main] INFO  c.codeborne.selenide.impl.FileHelper - Creating folder: D:\tiki\tiki\target\screenshots
+2025-08-27 23:05:27 [main] INFO  tests.BaseTest - Tearing down test
+2025-08-27 23:05:27 [main] INFO  driver.DriverFactory - Closing browser
+2025-08-27 23:05:27 [main] INFO  c.c.s.d.CloseDriverCommand - Close webdriver: 1 -> ChromeDriver: chrome on windows (5acb9603f0d72145456b6e2e9644a3d2)...
+2025-08-27 23:05:27 [main] INFO  c.c.s.d.CloseDriverCommand - Closed webdriver 1 in 278 ms
+2025-08-27 23:05:27 [main] INFO  c.c.s.d.DisposablesRegistry - Unregister WebDriverInstance[config=StaticConfig, webDriver=ChromeDriver: chrome on windows (null), proxy=null, downloadsFolder=D:\tiki\tiki\build\downloads] in 1 [size=0]
+2025-08-27 23:05:27 [main] INFO  tests.BaseTest - Test teardown completed
+2025-08-27 23:09:42 [main] INFO  tests.BaseTest - Setting up test with browser: chrome and environment: prod
+2025-08-27 23:09:42 [main] INFO  driver.DriverFactory - Initializing chrome browser
+2025-08-27 23:09:42 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-27 23:09:42 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\leduc\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-27 23:09:43 [main] INFO  driver.DriverFactory - Browser initialized successfully
+2025-08-27 23:09:43 [main] INFO  tests.BaseTest - Test setup completed successfully
+2025-08-27 23:09:43 [main] INFO  pages.BasePage - Navigating to Tiki website: https://tiki.vn
+2025-08-27 23:10:09 [main] INFO  pages.BasePage - Waiting for page to load
+2025-08-27 23:10:10 [main] INFO  utils.PopupHandler - Waiting for page to become interactive
+2025-08-27 23:10:10 [main] INFO  utils.PopupHandler - Page appears to be interactive
+2025-08-27 23:10:10 [main] INFO  pages.BasePage - Waiting for page to load
+2025-08-27 23:10:11 [main] INFO  pages.BasePage - Waiting for element to be visible: Tiki logo
+2025-08-27 23:10:11 [main] INFO  utils.WaitUtils - Waiting for element with strategy: visible for 10 seconds
+2025-08-27 23:10:11 [main] INFO  utils.WaitUtils - Element wait completed successfully
+2025-08-27 23:10:11 [main] INFO  pages.BasePage - Successfully navigated to Tiki homepage
+2025-08-27 23:10:11 [main] INFO  pages.BasePage - Clicking on 'Nhà Sách Tiki' menu
+2025-08-27 23:10:11 [main] INFO  pages.BasePage - Waiting for page to load
+2025-08-27 23:10:12 [main] INFO  pages.BasePage - Clicking on element: Nhà Sách Tiki menu
+2025-08-27 23:10:12 [main] INFO  pages.BasePage - Waiting for element to be clickable: Nhà Sách Tiki menu
+2025-08-27 23:10:12 [main] INFO  utils.WaitUtils - Waiting for element with strategy: clickable for 10 seconds
+2025-08-27 23:10:12 [main] INFO  utils.WaitUtils - Element wait completed successfully
+2025-08-27 23:10:22 [main] INFO  c.codeborne.selenide.impl.FileHelper - Creating folder: D:\tiki\tiki\target\screenshots
+2025-08-27 23:10:23 [main] INFO  tests.BaseTest - Tearing down test
+2025-08-27 23:10:23 [main] INFO  driver.DriverFactory - Closing browser
+2025-08-27 23:10:23 [main] INFO  c.c.s.d.CloseDriverCommand - Close webdriver: 1 -> ChromeDriver: chrome on windows (addd191fb39b5a35208efcd594bcd1d4)...
+2025-08-27 23:10:23 [main] INFO  c.c.s.d.CloseDriverCommand - Closed webdriver 1 in 148 ms
+2025-08-27 23:10:23 [main] INFO  c.c.s.d.DisposablesRegistry - Unregister WebDriverInstance[config=StaticConfig, webDriver=ChromeDriver: chrome on windows (null), proxy=null, downloadsFolder=D:\tiki\tiki\build\downloads] in 1 [size=0]
+2025-08-27 23:10:23 [main] INFO  tests.BaseTest - Test teardown completed
+2025-08-27 23:12:18 [main] INFO  tests.BaseTest - Setting up test with browser: chrome and environment: prod
+2025-08-27 23:12:18 [main] INFO  driver.DriverFactory - Initializing chrome browser
+2025-08-27 23:12:18 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 138.0.7204.183 (resolved driver for Chrome 138)
+2025-08-27 23:12:18 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\leduc\.cache\selenium\chromedriver\win64\138.0.7204.183\chromedriver.exe
+2025-08-27 23:12:19 [main] INFO  driver.DriverFactory - Browser initialized successfully
+2025-08-27 23:12:19 [main] INFO  tests.BaseTest - Test setup completed successfully
+2025-08-27 23:12:20 [main] INFO  pages.BasePage - Navigating to Tiki website: https://tiki.vn

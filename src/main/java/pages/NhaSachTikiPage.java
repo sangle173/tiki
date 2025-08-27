@@ -14,8 +14,8 @@ public class NhaSachTikiPage extends BasePage {
 
     // Locators
     private final SelenideElement breadcrumb = $(".breadcrumb");
-    private final SelenideElement allProductsButton = $x("//span[contains(text(),'" + AppConstants.ALL_PRODUCTS_BUTTON + "')]");
     private final SelenideElement pageTitle = $("h1");
+    private final SelenideElement allButton = $x("//button[contains(@class,'grYDwO')]//div[text()='Tất cả']/parent::button");
 
     @Step("Verify breadcrumb text")
     public boolean verifyBreadcrumb() {
@@ -32,8 +32,11 @@ public class NhaSachTikiPage extends BasePage {
     @Step("Click on 'Tất cả' button under 'Tất cả sản phẩm' section")
     public FilterDialogPage clickAllProductsButton() {
         logger.info("Clicking on 'Tất cả' button");
-        scrollToElement(allProductsButton, "'Tất cả' button");
-        clickElement(allProductsButton, "'Tất cả' button");
+        
+        
+        scrollToElement(allButton, "'Tất cả' button");
+        clickElement(allButton, "'Tất cả' button");
+        
         return new FilterDialogPage();
     }
 

@@ -30,25 +30,24 @@ public class FilterSearchTest extends BaseTest {
         // Step 2: Select left menu Nhà Sách Tiki
         NhaSachTikiPage nhaSachPage = homePage.clickNhaSachTikiMenu();
 
-        // sleep(100000);
        // Step 3: Verify: Breadcrumb is "Trang chủ > Nhà Sách Tiki"
        verifyBreadcrumb(nhaSachPage);
 
        // Step 4: Click on Tất cả button under Tất cả sản phẩm section
        FilterDialogPage filterDialog = nhaSachPage.clickAllProductsButton();
 
-//        // Step 5: Verify: "Tất cả bộ lọc" dialog is displayed
-//        verifyFilterDialogDisplayed(filterDialog);
-//
-//        // Step 6: Check on Nhà cung cấp "Nhà sách Fahasa" checkbox
-//        // Step 7: Enter price range 60.000 - 140.000, then select Xem Kết quả button
-//        ResultGridPage resultGrid = filterDialog.applyFilters();
-//
-//        // Step 8: Verify: "Nhà cung cấp "Nhà sách Fahasa"" is highlighted
-//        verifyFahasaSupplierHighlighted(resultGrid);
-//
-//        // Step 9: Verify: Price of all displayed items in the result grid is within the range 60.000đ - 140.000đ
-//        verifyPriceRange(resultGrid);
+       // Step 5: Verify: "Tất cả bộ lọc" dialog is displayed
+       verifyFilterDialogDisplayed(filterDialog);
+
+       // Step 6: Check on Nhà cung cấp "Nhà sách Fahasa" checkbox
+       // Step 7: Enter price range 60.000 - 140.000, then select Xem Kết quả button
+       ResultGridPage resultGrid = filterDialog.applyFilters();
+
+       // Step 8: Verify: "Nhà cung cấp "Nhà sách Fahasa"" is highlighted
+       verifyFahasaSupplierHighlighted(resultGrid);
+
+       // Step 9: Verify: Price of all displayed items in the result grid is within the range 60.000đ - 140.000đ
+       verifyPriceRange(resultGrid);
     }
 
     @Step("Verify breadcrumb is correct")
