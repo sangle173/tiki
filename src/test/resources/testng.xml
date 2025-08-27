@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Tiki Automation Test Suite" parallel="methods" thread-count="1">
+
+    <parameter name="browser" value="chrome"/>
+    <parameter name="environment" value="prod"/>
+
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+        <listener class-name="listeners.TestListener"/>
+    </listeners>
+
+    <test name="Tiki Functional Tests">
+        <classes>
+            <class name="tests.FilterSearchTest"/>
+        </classes>
+    </test>
+
+</suite>
+
